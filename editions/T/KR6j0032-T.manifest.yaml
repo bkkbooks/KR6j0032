@@ -1,0 +1,70 @@
+canonical_identifier: bkk:krp/KR6j0032/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0032/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6j0032_001-T.yaml, hash: 'sha256:214fdee00f011f4ace0d2470c069b0f237650d9b41e6b60b67cf46d7684f1b11'}
+  - {seq: 2, filename: KR6j0032_002-T.yaml, hash: 'sha256:553e30d202b6c01419a3716cf51dde4e49d1a5c9d312041da314ab1dbcbe5fc7'}
+  - {seq: 3, filename: KR6j0032_003-T.yaml, hash: 'sha256:b5241a86fdeff54cf2930732abe870c7ef6de214eab86d6886c730fbaec36112'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0032_001-T.markers.yaml, hash: 'sha256:5a1151f8ac6571b1866fedbab1b10da303cc41dd4d348251a8817534b5f2c846'}
+  - {seq: 2, role: markers, filename: assets/KR6j0032_002-T.markers.yaml, hash: 'sha256:83f53a181691301ea55b92ec1207f8f6118a3e63b3c973482459b26167dfa753'}
+  - {seq: 3, role: markers, filename: assets/KR6j0032_003-T.markers.yaml, hash: 'sha256:37e45f597f57170c7a4d25961aa0af29183fd3999727e8014ab4caf8a7b32ed0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8422
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10981
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 7098
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0032_T_003-0499c06.h.3
+    span:
+    - body
+    - 0
+    - 7098
+  label: 金剛峰樓閣一切瑜伽瑜祇經
+  type: section
+  level: 2
+metadata:
+  title: 金剛峰樓閣一切瑜伽祇經修行法
+  identifiers:
+    krp: KR6j0032
+    canon: T
+    vol: '61'
+    'no': '2228'
+  tags:
+    kr-categories: KR6j
+  source:
+    repository: tls-texts
+    path: data/tls/KR6j0032.xml
+  edition:
+    short: T
+hash: sha256:9b443a9c2b288f7821824699295c9e31f38a1bd531cc889b386f6a5cdd759d88

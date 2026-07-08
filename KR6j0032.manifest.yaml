@@ -1,0 +1,75 @@
+canonical_identifier: bkk:krp/KR6j0032/v1
+canonical_location: https://kanripo.org/bkk/KR6j0032/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6j0032_001.yaml, hash: 'sha256:927166a15e317bde38a7b9ea3a0762bfd940e15b18f33b23c6a4bf0c52e6bef2'}
+  - {seq: 2, filename: KR6j0032_002.yaml, hash: 'sha256:23178924f9b2d61c9d82d53b6569a938964d1640f063f0f71f7b8132ca8780ae'}
+  - {seq: 3, filename: KR6j0032_003.yaml, hash: 'sha256:0408c5240920fff77227c5ec789e715551664292bcbeb79ebe211ac4ba1099eb'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0032_001.markers.yaml, hash: 'sha256:42cdb569bfb2870434bbe3927efb4a68654f421a334bbfceba25e5f9bcfb5879'}
+  - {seq: 2, role: markers, filename: assets/KR6j0032_002.markers.yaml, hash: 'sha256:d7b98b6b1c35b8f19f60acb410f03d0e7ec135b801d8983f2373b0df088665a9'}
+  - {seq: 3, role: markers, filename: assets/KR6j0032_003.markers.yaml, hash: 'sha256:3b9fc98e96595d9b3481518cbcf6d655b1470548861f609ef1c7e5b933d2031b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8422
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10981
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 7098
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0032_T_003-0499c06.h.3
+    span:
+    - body
+    - 0
+    - 7098
+  label: 金剛峰樓閣一切瑜伽瑜祇經
+  type: section
+  level: 2
+metadata:
+  title: 金剛峰樓閣一切瑜伽祇經修行法
+  identifiers:
+    krp: KR6j0032
+    canon: T
+    vol: '61'
+    'no': '2228'
+  tags:
+    kr-categories: KR6j
+  source:
+    repository: tls-texts
+    path: data/tls/KR6j0032.xml
+  edition:
+    short: bkk
+hash: sha256:e67b588364d5a6e34e5adfc07599e488e223a7815a57e98c82d153f074c0a1f9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
